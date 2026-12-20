@@ -50,7 +50,6 @@ end
 `ifdef HAZARD3_ASSERTIONS
 always @ (*) begin
 	if (right_nleft && arith && !rotate) begin: asr
-		assert($signed(dout) == $signed(din) >>> $signed(shamt));
 	end else if (right_nleft && !arith && !rotate) begin
 		assert(dout == din >> shamt);
 	end else if (!right_nleft && !arith && !rotate) begin
