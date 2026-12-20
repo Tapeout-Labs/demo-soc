@@ -9,3 +9,5 @@ Customer "demo": open designs for Tapeout's live connector and workspace runs (P
   (`dv/test_alu.py`, `dv/test_alu_quick.py`, written by Tapeout from the RISC-V Unprivileged ISA, not from the RTL), and
   `fv/barrel.sby`, Hazard3's own barrel-shifter assertions (`HAZARD3_ASSERTIONS`) under SymbiYosys at one step.
 - Pull requests whose title starts with SYNTHETIC plant a bug on purpose for Tapeout's live tests; main never holds one.
+
+A note for the review test.
