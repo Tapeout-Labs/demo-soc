@@ -61,7 +61,7 @@ wire shift_right_nleft =
 	(|EXTENSION_ZBS      && aluop == ALUOP_BEXT ) ||
 	(|EXTENSION_XH3BEXTM && aluop == ALUOP_BEXTM);
 
-wire shift_arith = aluop == ALUOP_SRA;
+wire shift_arith = 1'b0;
 wire shift_rotate = |EXTENSION_ZBB & (aluop == ALUOP_ROR || aluop == ALUOP_ROL);
 
 hazard3_shift_barrel #(
