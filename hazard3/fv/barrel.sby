@@ -1,0 +1,18 @@
+# Hazard3's own properties of its barrel shifter (hdl/arith/hazard3_shift_barrel.v, `ifdef HAZARD3_ASSERTIONS: arithmetic
+# and logical right shifts and the left shift equal Verilog's operators), checked for every input at one step: the shifter
+# is combinational, so one step covers every value of din, shamt, right_nleft, rotate and arith.
+[options]
+mode bmc
+depth 1
+
+[engines]
+smtbmc yices
+
+[script]
+read -formal -DHAZARD3_ASSERTIONS hazard3_shift_barrel.v
+prep -top hazard3_shift_barrel
+
+[files]
+../hdl/arith/hazard3_shift_barrel.v
+../hdl/hazard3_config.vh
+../hdl/hazard3_width_const.vh

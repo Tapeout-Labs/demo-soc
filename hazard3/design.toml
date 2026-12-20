@@ -1,0 +1,5 @@
+# What `tapeout init` reads this design with: its top (the core as one bus port, as the PRD's Chip 1 configures it)
+# and the include directory Hazard3's files include from.
+[design]
+top = "hazard3_cpu_1port"
+include_dirs = ["hdl"]

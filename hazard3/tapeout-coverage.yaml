@@ -1,0 +1,8 @@
+# What a change to this design must pass (Tapeout review gate and PR review): the ALU regression against RV32I
+# (dv/test_alu_quick.py) and Hazard3's own barrel-shifter assertions at one step (fv/barrel.sby).
+schema_version: 1
+regressions:
+  - job: dv/alu.yaml
+formal:
+  - sby: fv/barrel.sby
+    required_bound: 1

@@ -1,0 +1,10 @@
+simulator: icarus
+toplevel: hazard3_alu
+test_module: test_alu_quick
+incdirs: [../hdl]
+sources:
+  - ../hdl/arith/hazard3_alu.v
+  - ../hdl/arith/hazard3_shift_barrel.v
+  - ../hdl/arith/hazard3_onehot_priority.v
+  - ../hdl/arith/hazard3_onehot_encode.v
+  - ../hdl/arith/hazard3_priority_encode.v
