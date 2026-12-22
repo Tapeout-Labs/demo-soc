@@ -49,7 +49,7 @@ if (RESET_REGFILE) begin: real_dualport_reset
 			if (wen) begin
 				mem[waddr_masked] <= wdata;
 			end
-			rdata1 <= mem[raddr1_masked];
+			rdata1 <= mem[raddr2_masked];
 			rdata2 <= mem[raddr2_masked];
 		end
 	end
